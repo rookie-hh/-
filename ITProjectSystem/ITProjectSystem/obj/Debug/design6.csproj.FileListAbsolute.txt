@@ -1,0 +1,9 @@
+D:\C#项目\design6\design6\bin\Debug\design6.exe.config
+D:\C#项目\design6\design6\bin\Debug\design6.exe
+D:\C#项目\design6\design6\bin\Debug\design6.pdb
+D:\C#项目\design6\design6\obj\Debug\design6.csproj.AssemblyReference.cache
+D:\C#项目\design6\design6\obj\Debug\design6.Properties.Resources.resources
+D:\C#项目\design6\design6\obj\Debug\design6.csproj.GenerateResource.cache
+D:\C#项目\design6\design6\obj\Debug\design6.csproj.CoreCompileInputs.cache
+D:\C#项目\design6\design6\obj\Debug\design6.exe
+D:\C#项目\design6\design6\obj\Debug\design6.pdb
